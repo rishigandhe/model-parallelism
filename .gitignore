@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pth
+data/
+.DS_Store
+.vscode/
